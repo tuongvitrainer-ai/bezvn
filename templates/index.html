@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Công Cụ Phân Tích Kênh YouTube</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Công Cụ Phân Tích Kênh YouTube</h1>
+        
+        <div class="form-group">
+            <label for="api-key">1. API Key của bạn:</label>
+            <input type="password" id="api-key" placeholder="Dán API Key của Google Cloud vào đây">
+        </div>
+        
+        <div class="form-group">
+            <label for="channel-list">2. Danh sách Kênh (Mỗi kênh 1 dòng):</label>
+            <textarea id="channel-list" rows="10" placeholder="https://www.youtube.com/@channel1&#10;https://www.youtube.com/@channel2&#10;UCv_t5tB0j0SQLNso0bl-2MA"></textarea>
+        </div>
+        
+        <button id="submit-btn">
+            <span class_name="text">Phân Tích & Tải Kết Quả</span>
+            <div class="spinner" id="loading" style="display: none;"></div>
+        </button>
+
+        <div id="error-message" class="error" style="display: none;"></div>
+    </div>
+    
+    <script src="/static/script.js"></script>
+</body>
+</html>
